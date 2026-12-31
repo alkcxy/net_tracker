@@ -1,4 +1,4 @@
-FROM python:3.8.5-buster
+FROM python:3.11.4-buster
 LABEL Alessio Caradossi <alkcxy@gmail.com>
 WORKDIR /usr/src/app
 
